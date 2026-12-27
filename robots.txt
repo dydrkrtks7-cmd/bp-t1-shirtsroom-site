@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://maphoshirts.space/sitemap.xml
-Sitemap: https://maphoshirts.space/sitemap-pages.xml
 Sitemap: https://maphoshirts.space/sitemap-index.xml
+
+Sitemap: https://maphoshirts.space/sitemap-pages.xml
